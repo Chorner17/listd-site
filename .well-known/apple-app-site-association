@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "6ZN9KTCU5D.ca.prairienomad.listd",
+        "paths": [
+          "/listing/*",
+          "/payment-success",
+          "/payment-cancelled"
+        ]
+      }
+    ]
+  }
+}
