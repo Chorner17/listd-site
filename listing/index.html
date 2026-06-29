@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listd — View Listing</title>
+  <meta name="apple-itunes-app" content="app-id=6770723351">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #F6F8F9;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 40px 32px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .logo {
+      background: #1E6B8C;
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+    .logo span {
+      color: white;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    h1 {
+      color: #1A2B3C;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #6B7280;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: block;
+      background: #1E6B8C;
+      color: white;
+      text-decoration: none;
+      padding: 16px 24px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .btn-outline {
+      display: block;
+      border: 2px solid #1E6B8C;
+      color: #1E6B8C;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 24px;
+      color: #9CA3AF;
+      font-size: 12px;
+    }
+  </style>
+  <script>
+    // Try to open the app via universal link
+    window.addEventListener('load', function() {
+      const path = window.location.pathname;
+      const listingId = path.split('/listing/')[1];
+      if (listingId) {
+        // Store the listing ID for after app opens
+        setTimeout(function() {
+          window.location.href = 'https://apps.apple.com/ca/app/listd/id6770723351';
+        }, 2500);
+      }
+    });
+  </script>
+</head>
+<body>
+  <div class="card">
+    <div class="logo"><span>Listd</span></div>
+    <h1>View this listing in the Listd app</h1>
+    <p>Someone shared a property listing with you. Open it in the Listd app for the full experience — photos, map, messaging, and more.</p>
+    <a href="https://apps.apple.com/ca/app/listd/id6770723351" class="btn">Open in Listd</a>
+    <a href="https://apps.apple.com/ca/app/listd/id6770723351" class="btn-outline">Download Listd — Free</a>
+    <div class="footer">Prairie Nomad Technologies · Buy and sell property privately across Canada</div>
+  </div>
+</body>
+</html>
